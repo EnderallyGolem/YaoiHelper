@@ -8,3 +8,4 @@ triggers.YaoiHelper/BuildRegion.placements.name.build_region=Build Allowed Regio
 
 entities.YaoiHelper/HDShaderController.placements.name.hd_shader_controller=HD Shader Controller
 entities.YaoiHelper/BuildController.placements.name.build_controller=Build Controller
+entities.YaoiHelper/GameWindowController.placements.name.game_window_controller=Game Window Controller
